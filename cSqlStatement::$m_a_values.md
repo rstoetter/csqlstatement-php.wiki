@@ -5,7 +5,7 @@ Property $m_a_values
 * Namespace : rstoetter\cSqlStatement
 * Class name: [cSqlStatement](rstoetter-cSqlStatement-cSqlStatement)
 
-
+array with the field values, dimensions must match with the columns array
 
 
 

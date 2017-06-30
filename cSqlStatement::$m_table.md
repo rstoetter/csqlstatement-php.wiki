@@ -5,7 +5,7 @@ Property $m_table
 * Namespace : rstoetter\cSqlStatement
 * Class name: [cSqlStatement](rstoetter-cSqlStatement-cSqlStatement)
 
-
+the name of the table
 
 
 
